@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Joshua Meisenbacher | UX Portfolio Preview</title>
+    <link rel="stylesheet" href="app/globals.css" />
+    <style>
+      .preview-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+      .project-card__image {
+        min-height: 300px;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#">Joshua Meisenbacher</a>
+      <nav aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#thinking">About</a>
+        <a href="#">Resume</a>
+        <a href="mailto:joshua.meisenbacher@gmail.com">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section">
+        <div class="eyebrow">UX systems, cognition, decision support</div>
+        <h1>UX designer focused on cognitive systems, adaptive support, and decision-heavy experiences.</h1>
+        <p class="hero__lede">
+          I design products for moments where users are overloaded, uncertain, or trying to move through complex
+          information.
+        </p>
+        <div class="button-row">
+          <a class="button button--primary" href="#work">View work</a>
+          <a class="button button--secondary" href="#thinking">About me</a>
+        </div>
+        <div class="cred-row">
+          <span>MS Applied Cognition &amp; Neuroscience</span>
+          <span>UX Research + Product Design</span>
+          <span>Behavioral research background</span>
+          <span>SwiftUI / Figma / usability testing / prototyping</span>
+        </div>
+      </section>
+
+      <section class="section section--work" id="work">
+        <div class="section-heading">
+          <p class="eyebrow">Featured work</p>
+          <h2>Complex experiences, made easier to act on.</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card accent-green">
+            <div class="project-card__image">
+              <img class="preview-image" src="public/projects/time-anchor-hero.png" alt="" />
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span>UX systems, SwiftUI prototype</span>
+                <span>Working iOS prototype</span>
+              </div>
+              <h3>Time Anchor</h3>
+              <p>Adaptive execution-support planner for neurodivergent users.</p>
+              <dl>
+                <div>
+                  <dt>Methods</dt>
+                  <dd>Systems modeling, scenario design, adaptive logic, prototype critique</dd>
+                </div>
+                <div>
+                  <dt>Outcome</dt>
+                  <dd>
+                    A working adaptive planning prototype with anchored day structure, capacity check-ins, reminders,
+                    correction learning, and scenario-based demo materials.
+                  </dd>
+                </div>
+              </dl>
+              <div class="tag-row">
+                <span>UX Systems</span>
+                <span>Cognitive Support</span>
+                <span>SwiftUI</span>
+                <span>Adaptive Logic</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card accent-blue">
+            <div class="project-card__image">
+              <img class="preview-image" src="public/projects/nicu-personas.png" alt="" />
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span>Health UX, information architecture</span>
+                <span>Concept prototype</span>
+              </div>
+              <h3>NICU For U</h3>
+              <p>Parent-facing support system for navigating NICU uncertainty.</p>
+              <div class="tag-row">
+                <span>Health UX</span>
+                <span>Information Architecture</span>
+                <span>Parent Support</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card accent-amber">
+            <div class="project-card__image">
+              <img class="preview-image" src="public/projects/sizecompare-results.png" alt="" />
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span>Unity prototype, usability testing</span>
+                <span>Interactive prototype</span>
+              </div>
+              <h3>SizeCompare</h3>
+              <p>Clothing fit prototype that helps users interpret sizing through body-based comparison.</p>
+              <div class="tag-row">
+                <span>Fit UX</span>
+                <span>Unity Prototype</span>
+                <span>Usability Testing</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card accent-red">
+            <div class="project-card__image">
+              <img class="preview-image" src="public/projects/ac-origins-study.png" alt="" />
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span>Game UX, onboarding</span>
+                <span>Research-backed redesign</span>
+              </div>
+              <h3>AC Origins Onboarding Redesign</h3>
+              <p>Onboarding redesign addressing negative transfer from older game control schemas.</p>
+              <div class="tag-row">
+                <span>Game UX</span>
+                <span>Onboarding</span>
+                <span>Usability Testing</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="thinking">
+        <div class="section-heading">
+          <p class="eyebrow">How I think</p>
+          <h2>Design is the structure that helps people move.</h2>
+        </div>
+        <div class="thinking-grid">
+          <article class="thinking-card">
+            <h3>Behavior before interface</h3>
+            <p>I start by asking where users break down: starting, switching, deciding, recovering, trusting.</p>
+          </article>
+          <article class="thinking-card">
+            <h3>Systems over screens</h3>
+            <p>I map the logic behind the experience, not just the visible UI.</p>
+          </article>
+          <article class="thinking-card">
+            <h3>Research into structure</h3>
+            <p>I translate observations into flows, constraints, interventions, and measurable decisions.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section about-preview">
+        <p>
+          My background is in cognitive neuroscience, behavioral research, and product design. I'm interested in tools
+          that reduce cognitive burden, support better decisions, and adapt to real human variability.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
