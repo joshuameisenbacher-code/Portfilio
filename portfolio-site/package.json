@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "postinstall": "npm install --save-dev @types/react @types/node"
   },
   "dependencies": {
     "@next/mdx": "^14.2.0",
